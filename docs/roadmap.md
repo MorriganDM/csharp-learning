@@ -16,7 +16,7 @@
 - [x] `for`: índices, condições, incrementos, acumulação
 - [x] `while` — contagem regressiva de 10 a 1 executada e validada
 - [ ] `do-while` e revisão de condições de parada para entradas inesperadas
-- [ ] `break` e `continue` — **próxima prática**
+- [x] `break` e `continue` — exercícios 07 e 08, revisados
 - [ ] `switch` e expressões `switch`
 
 ### Arrays e coleções
@@ -28,8 +28,8 @@
 - [ ] `HashSet<T>`
 
 ### Métodos e decomposição
-- [ ] Declaração de métodos, parâmetros, retornos e escopo
-- [ ] Separação de responsabilidades e leitura do fluxo entre métodos
+- [x] Declaração de métodos, parâmetros, retornos (`void`, `decimal`, `bool`) e escopo — exercícios 10 a 14
+- [x] Separação introdutória de responsabilidades e leitura do fluxo entre métodos — exercícios 10 a 14
 - [ ] Sobrecarga de métodos
 
 ### Diagnóstico, testes e análise
@@ -44,7 +44,7 @@
 **Critério de saída:** implementar pequenos programas sem solução pronta, justificar condições, laços e estruturas de dados, testar casos-limite e investigar defeitos com método. Revisitar fundamentos já praticados em contextos novos.
 
 ## 02 — Orientação a objetos
-Classes, construtores, encapsulamento, interfaces, composição, herança, polimorfismo, generics e SOLID. **Pendente.**
+**Iniciada:** classes e objetos, campo privado e métodos públicos de instância no exercício 15, com três objetos independentes e saídas verificadas. **Próximo:** referências compartilhadas versus instâncias diferentes; `static` versus instância. Construtores, propriedades, interfaces, composição, herança, polimorfismo, generics e SOLID ainda pendentes.
 
 ## 03 — C# moderno
 LINQ, lambdas, delegates, eventos, nullable reference types, records, pattern matching, async/await, concorrência e memória. **Pendente.**
@@ -70,4 +70,4 @@ Portfólio, entrevistas técnicas, algoritmos, system design e preparação para
 ## Projeto principal
 **Atlas API:** ainda não iniciado. Começará simples e crescerá conforme os conceitos forem demonstrados na prática.
 
-**Última atualização:** 2026-11-20.
+**Última atualização:** 2026-11-30 (sessão local; commit no GitHub em 2026-12-01 UTC).
