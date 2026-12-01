@@ -74,3 +74,25 @@ Start `while`, then `break` and `continue`, one short implementation exercise at
 
 ### Next session
 Practice `break` and `continue`, then progressively expand control-flow exercises. Keep debugging as a transversal skill.
+
+## 2026-11-26 to 2026-11-30 — Exercises 07–15, methods and first objects
+
+### Evidence of practice
+- **07:** `while`, `if`, `break` — stock reserve at 3 units; code reviewed and saved via GitHub, without confirmed execution.
+- **08:** `for`, `continue`, parity filter — needed hints for traditional `for`, `Length`, index versus value, and boundary comparison. Reviewed and saved; no confirmed execution.
+- **09:** array sales report — independently wrote correct `for` initialization, boundary operator and increment; fixed `Length`, indexed access and display numbering. Reviewed and saved.
+- **10:** `ShowSystemStatus()`, `static void` — executed successfully in `MethodsPractice`.
+- **11:** `ShowProduct(string, int)` — arguments and parameters correct; needed reminder to include `static void` in the signature. Reviewed and saved.
+- **12:** `CalculateTotal(decimal, int)` — implemented and executed, returning 102; corrected output concatenation. Reviewed and saved.
+- **13:** `HasEnoughStock(int, int)` — executed with True/False outputs, simplified unnecessary ternary into direct boolean return.
+- **14:** field `static int stock`, local `quantity`, `RemoveStock(int)` — compiled and ran with stock 7. Explained why two calls reduce 10 to 4.
+- **15:** object creation and encapsulation — `Product` has private instance field `stock` and public methods `ChangeStock(int)` and `ShowStock(string)`. Independently extended the exercise to three products, and verified outputs: flip-flops 10→5; pants 10→30; underwear 10→1. Pushed source in commit `7c9f074` at `Encapsulation/Encapsulation/Program.cs`.
+
+### Observed difficulties and teaching adjustments
+- Confusion with `for` syntax, index boundaries, local access modifiers, and method signatures; recovered through small corrections and actual runs.
+- The mentor initially asked about modifying different objects without providing an operation to change state; the student correctly objected. The exercise was extended to include a public state-changing method before reasoning about object independence.
+- Keep statements about implementation evidence distinct from confirmed execution; use code observed in the repository when reviewing a push.
+- The student develops and commits source locally when on PC; the assistant may edit documentation, but should create source files only when studying via phone or on explicit request.
+
+### Next practice
+A small runnable experiment comparing two objects created with separate `new` calls versus two references to the same object, followed by an introduction to `static` versus instance fields. Not yet completed.
